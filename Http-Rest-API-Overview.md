@@ -1,4 +1,5 @@
-## Http Rest API Overview
+
+http rest api server port: 8086
 
 | No. | API Path/Command                        | Method | Description                       | Example / Remarks                                                |
 |-----|-----------------------------------------|--------|-----------------------------------|------------------------------------------------------------------|
